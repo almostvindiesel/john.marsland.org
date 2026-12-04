@@ -1,5 +1,8 @@
 RewriteEngine On
 
+# The site is a git checkout: never serve .git or other dotfiles (except .well-known)
+RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
 # Clean URLs: /ruminations/<slug> → /ruminations/<slug>.html
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
