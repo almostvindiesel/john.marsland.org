@@ -59,12 +59,7 @@ strong {
 	font-weight: bolder;
 }
 
-
-.strong {
-	font-size: 1.0em !important;
-}
-
-.writing-articles, .projects-item, .recipes-item {
+.writing-articles, .projects-item {
 	text-align: left;
 }
 
@@ -72,6 +67,27 @@ strong {
 	color: #888fc4;
 	font-size: 0.8em;
 	margin-left: 10px;
+}
+
+/* Image logos, matched in size and tone to the .icon-color glyphs.
+   Opacity differs per logo because their original colors do. */
+.logo-icon {
+	width: 1.25em;
+	height: 1em;
+	object-fit: contain;
+	vertical-align: middle;
+	margin-right: 4px;
+	filter: grayscale(1);
+}
+.logo-itlyst {
+	height: 0.9em;
+	opacity: 0.2;
+}
+.logo-vidmired {
+	opacity: 0.24;
+}
+.logo-fastfood {
+	opacity: 0.3;
 }
 
 .icon-color {
@@ -257,11 +273,6 @@ body.is-loading #main {
 	transition: opacity 0.25s ease-in-out;
 	opacity: 0;
 }
-/*.buttons2 {
-	cursor: default;
-	padding: 0;
-	letter-spacing: 0;
-}*/
 .buttons {
 	cursor: default;
 	padding: 0;
@@ -347,135 +358,31 @@ hr:before {
 #divider02:before {
 	width: 6%;
 }
-.image {
-	position: relative;
-	overflow: hidden;
-	max-width: 100%;
-	display: block;
-}
-.image a, .image span {
-	position: relative;
-	max-width: 100%;
-	display: inline-block;
-	vertical-align: top;
-}
-.image a img, .image span img {
-	display: block;
-}
-.image img {
-	width: 100%;
-	max-width: 100%;
-	display: inline-block;
-	vertical-align: top;
-}
-.image.full img {
-	display: block;
-}
-.image.full:first-child img {
-	border-top-left-radius: inherit;
-	border-top-right-radius: inherit;
-}
-.image.full:last-child img {
-	border-bottom-left-radius: inherit;
-	border-bottom-right-radius: inherit;
-}
-.image.full a, .image.full span {
-	display: block;
-}
-#image01 {
-	margin-top: 1.875rem !important;
-	margin-bottom: 1.875rem !important;
-}
-#image01 a, #image01 span {
-	border-radius: 10%;
-}
-#image01 img {
-	width: 14rem;
-	border-radius: 10%;
-}
+
 h1 br+br, h2 br+br, h3 br+br /*,p br+br*/ {
 	display: block;
 	content: ' ';
 	margin-top: 1.125rem;
 }
-h1 .li, h2 .li, h3 .li, p .li {
-	display: list-item;
-	padding-left: 0.5em;
-	margin: 0.75em 0 0 1em;
-}
-#text03 br+br {
-	margin-top: 0.75rem;
-}
+
 #text03 {
 	font-size: 1.5em;
 	line-height: 1.25;
 }
-#text04 br+br {
-	margin-top: 0.9rem;
-}
+
 #text04 {
 	letter-spacing: 0.225rem;
 	width: calc(100% + 0.225rem);
 	font-size: 0.75em;
 	line-height: 1.5;
 }
-#text05 br+br {
-	margin-top: 0.9rem;
-}
-#text05 {
-	line-height: 1.5;
-}
 
-#text06 {
-	letter-spacing: 0.025rem;
-	width: calc(100% + 0.025rem);
-	font-weight: 200;
-	text-transform: none;
-}
-#text06 a:hover {
-	color: #309EDB;
-}
-#text06 a {
-	text-decoration: underline;
-}
-#text09 {
-	letter-spacing: 0.025rem;
-	width: calc(100% + 0.025rem);
-	font-weight: 200;
-	text-transform: none;
-	text-align: left;
-	font-size: small;
-
-}
-
-
-#text09 a:hover {
-	color: #309EDB;
-}
-#text09 a {
-	text-decoration: underline;
-}
-
-#text01 br+br {
-	margin-top: 0.9rem;
-}
-#text01 {
-	line-height: 1.5;
-}
 #text07 {
 	letter-spacing: 0.025rem;
 	width: calc(100% + 0.025rem);
 	font-weight: 350;
 	text-transform: none;   
 }
-#text07b {
-	letter-spacing: 0.025rem;
-	width: calc(100% + 0.025rem);
-	font-weight: 500;
-	text-transform: none;
-    
-}
-
 #text07small {
 	letter-spacing: 0.025rem;
 	width: calc(100% + 0.025rem);
@@ -484,14 +391,6 @@ h1 .li, h2 .li, h3 .li, p .li {
     font-size: 75% !important;
 }
 
-
-#text08 {
-	letter-spacing: 0.025rem;
-	width: calc(100% + 0.025rem);
-	font-weight: 200;
-	text-transform: none;
-	color: gray;
-}
 .text10, #text10 {
 	letter-spacing: 0.025rem;
 	width: calc(100% + 0.025rem);
@@ -499,13 +398,6 @@ h1 .li, h2 .li, h3 .li, p .li {
 	text-transform: none;
 	font-size: medium;
 }
-
-#text02 a {
-	text-decoration: underline;
-}
-
-
-
 
 .text11 {
 	letter-spacing: 0.01rem;
@@ -516,29 +408,6 @@ h1 .li, h2 .li, h3 .li, p .li {
 	text-decoration: none;
 }
 
-.text12 {
-	letter-spacing: 0.01rem;
-	width: calc(100% + 0.01rem);
-	font-weight: 500;
-	text-transform: none;
-	font-size: medium;
-	text-decoration: none;
-}
-
-
-
-#text02 {
-	letter-spacing: 0.025rem;
-	width: calc(100% + 0.025rem);
-	font-weight: 200;
-	text-transform: none;
-}
-#text02 a:hover {
-	color: #309EDB;
-}
-#text02 a {
-	text-decoration: underline;
-}
 h1, h2, h3, p {
 	text-transform: uppercase;
 	color: #474747;
@@ -593,18 +462,7 @@ h1, h2, h3, p {
 	width: 60%;
 	height: 60%;
 }
-#icons01 .n01 svg {
-	fill: #CCCCCC;
-}
-#icons01 .n01 {
-	border: solid 1px #CCCCCC;
-}
-#icons01 .n01:hover {
-	border-color: #309EDB;
-}
-#icons01 .n01:hover svg {
-	fill: #309EDB;
-}
+
 #icons01 .n02 svg {
 	fill: #CCCCCC;
 }
@@ -715,13 +573,6 @@ h1, h2, h3, p {
 	#divider03 {
 		height: 1.625rem;
 		line-height: 1.625rem;
-	}
-	#image01 {
-		margin-top: 1.40625rem !important;
-		margin-bottom: 1.40625rem !important;
-	}
-	#image01 img {
-		width: 9rem;
 	}
 }
 @media (max-width: 480px) {
@@ -1013,7 +864,7 @@ body {
 	white-space: nowrap;
 }
 
-/* Section band headers (Bakes / Meals / Drinks) use the site's article h3 style */
+/* Section band headers (Bakes / Meals / Drinks) */
 #recipes-section .recipe-section-band {
 	margin: 48px 0 16px;
 	padding: 0;
@@ -1182,20 +1033,6 @@ body {
 	display: block;
 	clear: both;
 }
-/* Title: same style as the article titles (h3 align=center) */
-#individual-recipe .recipe-title {
-	text-align: center;
-	margin-bottom: 24px;
-}
-/* Short centered rule under the title */
-#individual-recipe .recipe-title::after {
-	content: '';
-	display: block;
-	width: 40px;
-	height: 1px;
-	margin: 12px auto 0;
-	background: #CCCCCC;
-}
 #individual-recipe .recipe-full-image {
 	float: right;
 	width: 40%;
@@ -1210,12 +1047,7 @@ body {
 /* Small spaced labels with a light rule; flow-root stops the rule short of the floated image */
 #individual-recipe .recipe-heading {
 	display: flow-root;
-	font-size: max(12px, 0.55em);
-	font-weight: 400;
-	letter-spacing: 0.25rem;
-	width: auto;
-	line-height: 1.5;
-	color: #474747;
+	font-size: 1.33rem;
 	margin: 28px 0 10px;
 	padding-bottom: 6px;
 	border-bottom: 1px solid #E5E5E5;
@@ -1293,63 +1125,185 @@ body {
 .results-table tr.keep td { background: #f4f5fb; }
 .results-table .muted { color: #888; font-size: 0.85em; }
 .table-note { color: #888; }
-.results-table tr.group td { text-align: left; font-weight: 600; color: #888fc4; font-size: 0.85em; padding-top: 1.1em; border-bottom: 1px solid #ccc; }
+
 @media (max-width: 767px) {
 	.results-table { font-size: 0.85em; }
 	.results-table th, .results-table td { padding: 0.4em 0.35em; }
 }
 
-.article-list { list-style: disc; padding-left: 1.5rem; margin-top: 0.5rem; font-family: 'Source Sans Pro', sans-serif; color: rgb(71, 71, 71); line-height: 1.6; font-size: 0.88em; }
-.article-list li { margin-bottom: 0.4rem; }
-.article-list b { font-weight: 600; }
 .results-table td.good { background: #e3f4e6; color: #1e6b33; font-weight: 600; }
 .results-table tr.keep td.good { background: #e3f4e6; }
 
-/* Model Evals: log-to-transaction diagram */
-.flow { font-family: 'Source Sans Pro', sans-serif; color: #474747; font-size: 0.88em; line-height: 1.4; margin: 1.2em 0 0.5em; letter-spacing: 0.02rem; }
-.flow .flow-row { display: flex; gap: 0.6em; }
-.flow .flow-row > * { flex: 1; }
-.flow .node { border-radius: 10px; padding: 0.7em 0.9em; border: 1px solid #e3e3e3; background: #fafafa; }
-.flow .node > b { display: block; font-weight: 600; margin-bottom: 0.15em; }
-.flow .node > span { display: block; }
-.flow .node.model { background: #eef0fb; border-color: #c9cdee; }
-.flow .node.data { background: #fdf4e3; border-color: #efd9a8; }
-.flow .node.code { background: #f2f2f2; border-color: #d8d8d8; }
-.flow .node.data .flow-row { margin-top: 0.5em; }
-.flow .mini { background: #fff; border: 1px solid #efd9a8; border-radius: 8px; padding: 0.5em 0.6em; }
-.flow .mini.plain { border-style: dashed; color: #777; }
-.flow .mini b { display: block; font-weight: 600; }
-.flow .mini span, .flow .mini i { display: block; font-size: 0.92em; }
-.flow .mini i { color: #888; margin-top: 0.2em; }
-.flow .arrow { text-align: center; color: #aaa; font-size: 1.1em; padding: 0.25em 0; }
-.flow .arrow em { font-size: 0.8em; color: #888; font-style: italic; }
-.flow .chips { display: flex; flex-wrap: wrap; gap: 0.4em; margin-top: 0.45em; }
-.flow .chips span { background: #fff; border: 1px solid #ddd; border-radius: 999px; padding: 0.15em 0.65em; font-size: 0.92em; }
-.flow figcaption { text-align: center; color: #888; font-size: 0.9em; margin-top: 0.8em; }
-.flow .key { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 3px; margin: 0 0.3em 0 0.9em; vertical-align: -0.05em; border: 1px solid #ccc; }
-.flow .key.model { background: #eef0fb; border-color: #c9cdee; }
-.flow .key.data { background: #fdf4e3; border-color: #efd9a8; }
-.flow .key.code { background: #f2f2f2; border-color: #d8d8d8; }
-@media (max-width: 767px) {
-	.flow .flow-row { flex-direction: column; gap: 0.4em; }
-}
-
-/* compact results table, simpler diagram */
+/* compact results table */
 .results-table.compact { font-size: 0.85em; }
 .results-table.compact th, .results-table.compact td { padding: 0.28em 0.5em; }
 .results-table.compact th:nth-child(2), .results-table td.m { text-align: left; }
 .results-table td.fam { text-align: left; color: #888fc4; font-weight: 600; white-space: nowrap; background: #fff !important; }
 .results-table tr.fam-start td { border-top: 1px solid #ccc; }
 .results-table.compact .muted { font-size: 0.85em; margin-left: 0.3em; }
-.flow .node { padding: 0.5em 0.8em; }
-.flow .node > b { display: inline; margin: 0; }
-.flow .node > span { display: inline; color: #666; margin-left: 0.4em; }
-.flow .flow-row .node { text-align: center; }
-.flow .arrow { padding: 0.1em 0; }
+
 @media (max-width: 767px) {
-	.flow .flow-row { flex-direction: row; }
+
 	.results-table.compact { font-size: 0.78em; }
 	.results-table.compact th, .results-table.compact td { padding: 0.25em 0.3em; }
 }
 .demo-gif { width: 320px; max-width: 85%; border: 1px solid #e3e3e3; border-radius: 14px; margin-top: 0.6em; }
 #fastfood-models-section p b, #fastfood-models-section td b { font-weight: 600; }
+
+/* ---------- Titles and headers (everywhere except the home page) ----------
+   Sized in rem so they scale with the body text */
+.post-title,
+.post-section,
+.post-sub,
+#individual-recipe .recipe-title,
+#individual-recipe .recipe-heading,
+#recipes-section .recipe-band-title {
+	width: auto;
+	font-family: 'Source Serif 4', Georgia, serif;
+	font-weight: 600;
+	line-height: 1.35;
+	letter-spacing: normal;
+	text-transform: none;
+	color: #474747;
+}
+.post-title,
+#individual-recipe .recipe-title {
+	margin-bottom: 1.5rem;
+	font-size: 2.2rem;
+	line-height: 1.2;
+	text-align: center;
+}
+/* Short centered rule under the title */
+.post-title::after,
+#individual-recipe .recipe-title::after {
+	content: '';
+	display: block;
+	width: 40px;
+	height: 1px;
+	margin: 16px auto 0;
+	background: #CCCCCC;
+}
+.post-section {
+	margin-bottom: 0.4rem;
+	font-size: 1.33rem;
+}
+.post-sub {
+	font-style: italic;
+	font-weight: 400;
+	font-size: 1.12rem;
+}
+#recipes-section .recipe-band-title {
+	font-size: 1.65rem;
+}
+/* Balance wrapped titles so a single word isn't left on its own line */
+.post-title,
+#individual-recipe .recipe-title {
+	text-wrap: balance;
+}
+@media (max-width: 767px) {
+	.post-title,
+	#individual-recipe .recipe-title {
+		margin-bottom: 1.1rem;
+		font-size: 1.6rem;
+	}
+	.post-title::after,
+	#individual-recipe .recipe-title::after {
+		margin-top: 12px;
+	}
+	.post-section,
+	#individual-recipe .recipe-heading {
+		font-size: 1.15rem;
+	}
+	.post-sub {
+		font-size: 1.02rem;
+	}
+	#recipes-section .recipe-band-title {
+		font-size: 1.35rem;
+	}
+}
+
+/* Writing and Projects lists: title and date on one row, description underneath */
+.list-entry {
+	display: grid;
+	grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+	column-gap: 0.7rem;
+	align-items: baseline;
+	padding: 0.7rem 0;
+	border-bottom: 1px solid #eee;
+	line-height: 1.45;
+}
+.list-entry .entry-icon {
+	grid-area: 1 / 1;
+}
+.list-entry a {
+	grid-area: 1 / 2;
+}
+.list-entry .updated-date {
+	grid-area: 1 / 3;
+	margin-left: 0;
+	font-size: 0.75rem;
+	white-space: nowrap;
+}
+.list-entry .entry-desc {
+	grid-area: 2 / 2 / auto / -1;
+	margin-top: 2px;
+	font-size: 0.88rem;
+	font-weight: 300;
+}
+/* Links inside a description stay in the text, not in the title cell */
+.list-entry .entry-desc a {
+	grid-area: auto;
+}
+.list-entry .logo-icon {
+	margin-right: 0;
+}
+#projects-section ul > br {
+	display: none;
+}
+/* Expanded screenshots line up with the text, clear of the icon column */
+#itlyst-preview,
+#joanneandjohn-screenshot {
+	margin: 0.8rem 0 0 2.2rem;
+	padding-bottom: 0.8rem;
+	border-bottom: 1px solid #eee;
+}
+@media (max-width: 767px) {
+	.list-entry {
+		line-height: 1.35;
+	}
+	.list-entry a {
+		font-size: 16px;
+	}
+	.list-entry .updated-date {
+		font-size: 13px;
+	}
+	.list-entry .entry-desc {
+		font-size: 14px;
+	}
+	.list-entry .entry-desc a {
+		font-size: inherit;
+	}
+}
+
+/* Writing list on wider screens: one line per essay */
+@media (min-width: 768px) {
+	#writing-section .list-entry {
+		grid-template-columns: 1.5rem auto minmax(0, 1fr) auto;
+		padding: 0.25rem 0;
+		line-height: 1.5;
+		border-bottom-color: #f3f3f3;
+	}
+	#writing-section .list-entry a {
+		font-size: 0.95rem;
+	}
+	#writing-section .list-entry .entry-desc {
+		grid-area: 1 / 3;
+		margin-top: 0;
+		font-size: 0.82rem;
+		color: #8a8a8a;
+	}
+	#writing-section .list-entry .updated-date {
+		grid-area: 1 / 4;
+		font-size: 0.72rem;
+	}
+}

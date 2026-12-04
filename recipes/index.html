@@ -14,12 +14,12 @@
   var parts = window.location.pathname.replace(/\/$/, '').split('/');
   var slug = parts[parts.length - 1];
   if (slug && slug !== 'index.html' && slug !== 'recipes') {
-    window.location.replace('https://john.marsland.org/#' + slug + '-recipe');
+    window.location.replace('/#' + slug + '-recipe');
   } else {
-    window.location.replace('https://john.marsland.org/#recipes');
+    window.location.replace('/#recipes');
   }
 })();
 </script>
-<p>Redirecting… <a href="https://john.marsland.org/#recipes">back to recipes</a></p>
+<p>Redirecting… <a href="/#recipes">back to recipes</a></p>
 </body>
 </html>
