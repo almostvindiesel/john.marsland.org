@@ -11,7 +11,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;1,200;1,400&family=Source+Serif+4:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
-	<link href="static/css/style.css?v=20261204h" rel="stylesheet">
+	<link href="static/css/style.css?v=20261204i" rel="stylesheet">
 	<link rel="stylesheet" href="static/css/fontawesome/all.min.css">
     <style>
       #main { opacity: 0; }
@@ -147,13 +147,13 @@
                         <br/><a id="writing-ruminations"></a><li><p class="post-section writing-articles">Ruminations</p></li>
 
                             <li><p id="text07" class="writing-articles list-entry">
-                                <span class="entry-icon"><i class="fas fa-burger icon-color"></i></span> <a href="#fastfood-models">Good Enough Is the New Frontier</a> <span class="entry-desc">Surprising model eval results</span>
+                                <span class="entry-icon"><i class="fas fa-burger icon-color"></i></span> <a href="#fastfood-models">Good enough is the new frontier</a> <span class="entry-desc">Surprising model eval results</span>
                                 <span class="updated-date">Dec 2026</span>
                                 </p>
                             </li>
 
                             <li><p id="text07" class="writing-articles list-entry">
-                                <span class="entry-icon"><i class="fas fa-brain icon-color"></i></span> <a href="#jev">Jev vs Frontier LLMs</a> <span class="entry-desc">Cost effective classification</span>
+                                <span class="entry-icon"><i class="fas fa-brain icon-color"></i></span> <a href="#jev">Jev vs frontier LLMs</a> <span class="entry-desc">Cost effective classification</span>
                                 <span class="updated-date">Oct 2026</span>
                                 </p>
                             </li>
@@ -194,7 +194,7 @@
                 <section id="fastfood-models-section">
                 <div class="article-text">
 
-                <h3 class="post-title">Good Enough Is the New Frontier</h3>
+                <h3 class="post-title">Good enough is the new frontier</h3>
 
                 <p id="text07">I tested 14 AI models to power conversational calorie logging in <a href="https://fastfoodlog.com" target="_blank">FastFood</a>. An open-weight model won on accuracy, speed and cost together, Google came a close second, and OpenAI and Anthropic didn’t make the cut.</p><br>
 
@@ -241,7 +241,7 @@
                 <p id="text07">If more of the work people hand to AI looks like this, narrow, well-defined and repeated thousands of times a day, frontier labs will lose market share as baseline model capability improves. Intelligence is becoming a commodity. Good enough is the new frontier.</p><br>
                 
                 <p id="text07small" class="table-note"><sup>*</sup>FastFood runs GLM through Friendli with zero data retention, so logs aren’t kept or used for training.</p>
-                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Good Enough Is the New Frontier', 'https://john.marsland.org/ruminations/fastfood-models')" title="Copy link">🔗 <u>copy link</u></button></p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Good enough is the new frontier', 'https://john.marsland.org/ruminations/fastfood-models')" title="Copy link">🔗 <u>copy link</u></button></p>
                 </div>
                 </section>
 
@@ -249,7 +249,7 @@
                 <section id="jev-section">
                 <div class="article-text">
 
-                <h3 class="post-title">Jev vs Frontier LLMs</h3>
+                <h3 class="post-title">Jev vs frontier LLMs</h3>
 
                 <p class="post-section">Primer</p>
                 <p id="text07">Every day, millions of datapoints on titles, talent, and companies flowed into Netflix’s <a href="https://netflixtechblog.medium.com/unlocking-entertainment-intelligence-with-knowledge-graph-da4b22090141" target="_blank">Entertainment Knowledge Graph</a> from hundreds of sources, and each one had to be matched to the right entity in the graph. Up to this point, most of the graph was constructed using a suite of ML models, supported by data labelers for edge cases and LLMs for a minority of sources. Both of these supporting solutions had been cost prohibitive to deploy at much larger scale to handle trickier edge cases. Recently, I reran a small version of that problem on a new kind of large language model, and it matched Claude Opus 5.5’s accuracy for about 1% of the cost.</p><br>
@@ -283,7 +283,7 @@
 
                 <p id="text07">To test it, I recreated a small version of the Entertainment Knowledge Graph matching problem. I created an evaluation dataset by sourcing a few hundred popular titles from a Spanish top tv ranking website and manually matched the correct Wikipedia page for each program (or supplied none if no page exists), as a human annotator would do. Next, I sourced web context search data via <a href="https://serper.dev/" target="_blank">Serper.dev</a> so that each model would be making decisions based on the same internet context. Finally, I developed scripts and provided them with the matching task and the search results. I selected a leading frontier model (Opus 5.5), more cost effective open source model (Qwen 3.8 Max + Flash), and lastly the challenger Jev to evaluate accuracy and cost per task performance.</p><br>
 
-                <p class="post-section">The Results</p>
+                <p class="post-section">The results</p>
                 <p id="text07">In success, each model would reach 95% accuracy or higher. On the first pass, Jev lagged far behind at 52%. After I split Jev’s decision into two questions (which candidate is best, and is any candidate right at all), Jev reached 95%, the same accuracy as Opus 5.5 on the same candidates. Qwen 3.8 Max scored 96%.</p><br>
 
                 <p id="text07">The big surprise, however, was cost. Jev was about 100x cheaper than Opus 5.5, 70x cheaper than Qwen 3.8 Max, and just over 5x cheaper than Qwen 3.8 Flash, which also scored lower than the threshold (89%).</p>
@@ -295,7 +295,7 @@
 
                 <p id="text07">A two-orders-of-magnitude cost reduction at comparable accuracy is a breakthrough. At Netflix scale, millions of matches a day, that is the difference between a budget line item and a rounding error. Assuming that this generalizes to many other classification tasks, I can see System One models like this becoming the default for high-volume classification. This was only a small test for one matching task against a small sample set. But the scale of improvement is hard to ignore.</p><br>
 
-                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Jev vs Frontier LLMs', 'https://john.marsland.org/ruminations/jev')" title="Copy link">🔗 <u>copy link</u></button></p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Jev vs frontier LLMs', 'https://john.marsland.org/ruminations/jev')" title="Copy link">🔗 <u>copy link</u></button></p>
                 </div>
 				</section>
 
@@ -303,7 +303,7 @@
                 <section id="are-you-not-entertained-section">
                 <div class="article-text">
 
-                <h3 class="post-title">Are You Not Entertained?</h3>
+                <h3 class="post-title">Are you not entertained?</h3>
 
                 <p id="text07">It's 9pm and the kids are finally asleep. Remote in hand, my partner and I are hunting for something to watch across Netflix, HBO Max, and Apple TV. She looks up reviews while I scroll through the services. Ten minutes later, we give up and resign ourselves to doomscrolling.</p><br>
 
@@ -336,7 +336,7 @@
 
                 <p id="text07"><a href="https://www.fastcompany.com/40491939/netflix-ceo-reed-hastings-sleep-is-our-competition" target="_blank">Sleep</a> is no longer Netflix's biggest competitor. Netflix famously set out to become HBO before HBO could become Netflix. The open question is whether it can become YouTube before YouTube becomes Netflix.</p><br>
 
-                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Are You Not Entertained?', 'https://john.marsland.org/ruminations/are-you-not-entertained')" title="Copy link">🔗 <u>copy link</u></button></p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Are you not entertained?', 'https://john.marsland.org/ruminations/are-you-not-entertained')" title="Copy link">🔗 <u>copy link</u></button></p>
                 </div>
 				</section>
 
@@ -345,7 +345,7 @@
                 <section id="explore-vs-exploit-section">
                 <div class="article-text">
 
-                <h3 class="post-title">Explore vs Exploit</h3>
+                <h3 class="post-title">Explore vs exploit</h3>
 
                 <p id="text07">For twenty years, I listened to the same music from my twenties. Turns out I'm not alone, most people stop exploring past their youth. My year end Spotify wrapped proved it, calling me out for listening to the same song nearly 500x that year, playing it out to the point that I can't play it again (see <a href='#diminishing-returns' target="_blank"> diminishing returns</a>).</p><br>
 
@@ -369,7 +369,7 @@
                 <p id="text07small">For more inspiration, listen to <i>"How am I supposed to find new music now that I'm old and irrelevant"</i> <a href="https://99percentinvisible.org/episode/one-year-the-day-the-music-stopped/transcript/">(link)</a> from one of my favorite podcasts for a varied take</p>
 
 
-                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Explore vs Exploit', 'https://john.marsland.org/ruminations/explore-vs-exploit')" title="Copy link">🔗 <u>copy link</u></button></p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Explore vs exploit', 'https://john.marsland.org/ruminations/explore-vs-exploit')" title="Copy link">🔗 <u>copy link</u></button></p>
                 </div>
 				</section>
 
@@ -401,7 +401,7 @@
 
                 <script src="https://cdnjs.cloudflare.com/ajax/libs/suncalc/1.9.0/suncalc.min.js"></script>
                 <div id="sunrise-calc-widget" style="margin: 1.5rem auto; max-width: 480px; border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; background: #fafaf8; font-family: inherit;">
-                  <p style="font-weight:600; font-size:0.88rem; margin:0 0 0.15rem; text-transform:none; letter-spacing:normal;">Sunrise Alarm Calculator</p>
+                  <p style="font-weight:600; font-size:0.88rem; margin:0 0 0.15rem; text-transform:none; letter-spacing:normal;">Sunrise alarm calculator</p>
                   <p style="font-size:0.73rem; color:#999; margin:0 0 1rem; text-transform:none; letter-spacing:normal;">Determine when to wake up for a sunrise summit</p>
 
                   <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.6rem 1rem; margin-bottom:1rem;">
@@ -528,7 +528,7 @@
                     <img src="static/img/hollywood-sign-sunrise.jpg" width=72% loading="lazy">
                 </p><br/>
 
-                <p class="post-section">Optional: Sunrise forecast</p>
+                <p class="post-section">Optional: sunrise forecast</p>
 
                 <p id="text07">On mostly sunny mornings, check a tool like <a href="https://alpenglowapp.com/forecasts/sunrise/los-angeles" target="_blank">Alpenglow</a> for the sunrise quality score. A score over 50% indicates a good sunrise, while 80%+ usually promises vibrant colors from high, scattered clouds without low fog blocking the horizon.</p><br>
 
@@ -547,7 +547,7 @@
 				<section id="la-campsites-section">
                     <div class="article-text">
 
-					<h3 class="post-title">LA Hike-in Campsites</h3>
+					<h3 class="post-title">LA hike-in campsites</h3>
 
 
                     <p id="text07">To train for backpacking the <a href="#jmt">John Muir Trail</a>, I went on a series of shakedown hikes to build fitness and test out trail gear. A nice side effect: these hikes gave me an excuse to scout hike-in campsites within a 90-minute drive of my base in Northeast Los Angeles. My favorite campsites have great views and solitude. Water on site and fire permissions were nice-to-haves, though these days it's rare to find a California campsite that still allows fires. Here are four hike-in campsites to consider for your backpacking adventures: <a href="#pacifico-camp">Pacifico Mountain</a>, <a href="#sheep-camp">Sheep Camp</a>, <a href="#kelly-camp">Kelly Camp</a>, <a href="#sulphur-camp">Sulphur Springs</a>.</p><br/>
@@ -632,7 +632,7 @@
                     </p><br/>
                     <p id="text07">Unfortunately, Henninger Flats is closed due to the Eaton fire — and tbd when / whether it will reopen. A shame. The campsites were protected by huge pine trees and had amazing views of Altadena and Los Angeles. It was the first hike-in campsite that I went to in Los Angeles.</p>
 
-                    <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'LA Hike-in Campsites', 'https://john.marsland.org/ruminations/la-campsites')" title="Copy link">🔗 <u>copy link</u></button></p>
+                    <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'LA hike-in campsites', 'https://john.marsland.org/ruminations/la-campsites')" title="Copy link">🔗 <u>copy link</u></button></p>
                     </div>
 				</section>
 
@@ -681,7 +681,7 @@
 				<section id="jmt-tips-section">
                     <div class="article-text">
 
-					<h3 class="post-title">John Muir Trail: Top Tips</h3>
+					<h3 class="post-title">John Muir Trail: top tips</h3>
 
 
                     <p id="text07">To prepare to hike the John Muir Trail Northbound, I watched dozens of videos and read even more articles, and <a href="#jmt">wrapped up the trail in mid July 2026</a>. Here are six tips that you're less likely to see elsewhere — that I hope will make your JMT experience even more special:</p>
@@ -729,7 +729,7 @@
                         <img src="static/img/jmt-planner-sheet.jpg" width=80% loading="lazy">
                     </p><br/>
 
-                    <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'John Muir Trail: Top Tips', 'https://john.marsland.org/ruminations/jmt-tips')" title="Copy link">🔗 <u>copy link</u></button></p>
+                    <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'John Muir Trail: top tips', 'https://john.marsland.org/ruminations/jmt-tips')" title="Copy link">🔗 <u>copy link</u></button></p>
                     </div>
 				</section>
 
@@ -801,43 +801,50 @@
 
                 <p id="text07">Below are my goto NELA hikes in nearby <a href=#nela-trails-griffith>Griffith Park</a>, <a href=#nela-trails-verdugos>Verdugo Mountains</a>, <a href=#nela-trails-angeles>Angeles National Forest</a>, as well as a <a href=#nela-trails-further-favorites>a few further favorites</a></p>
 
-                <div style="display:flex; gap:24px; font-family:'Source Sans Pro'; font-size:58%; font-weight:200; color:#474747; letter-spacing:0.025rem; line-height:2.0; margin:12px 0 20px 0; text-transform:none;">
-                  <div style="flex:1;">
-                    <div style="font-weight:500; margin-bottom:2px;">Griffith Park</div>
-                    <div>• <a href="#hollywood-sign-canyon" style="text-decoration:none; color:#474747;">Hollywood Sign via Canyon Drive</a>, 6mi</div>
-                    <div>• <a href="#mount-hollywood-amirs" style="text-decoration:none; color:#474747;">Mt Hollywood via Amir's Garden</a>, 4mi</div>
-                    <div>• <a href="#hollywood-wisdom-tree" style="text-decoration:none; color:#474747;">Hollywood Sign + Wisdom Tree</a>, 7.6mi</div>
+                <div class="trail-index">
+                  <div class="trail-group">
+                    <p class="post-sub">Griffith Park</p>
+                    <ul>
+                      <li><a href="#hollywood-sign-canyon">Hollywood Sign via Canyon Drive</a><span class="trail-distance">6mi</span></li>
+                      <li><a href="#mount-hollywood-amirs">Mt Hollywood via Amir's Garden</a><span class="trail-distance">4mi</span></li>
+                      <li><a href="#hollywood-wisdom-tree">Hollywood Sign + Wisdom Tree</a><span class="trail-distance">7.6mi</span></li>
+                    </ul>
                   </div>
-                  <div style="flex:1;">
-                    <div style="font-weight:500; margin-bottom:2px;">Verdugos</div>
-                    <div>• <a href="#mount-thom" style="text-decoration:none; color:#474747;">Mt Thom via Las Flores</a>, 4.6mi</div>
-                    <div>• <a href="#chandler-motorway" style="text-decoration:none; color:#474747;">Chandler Motorway</a>, 6.1mi</div>
-                    <div>• <a href="#la-tuna-canyon" style="text-decoration:none; color:#474747;">La Tuna Canyon</a>, 7.5mi</div>
-                    <div>• <a href="#cherry-canyon" style="text-decoration:none; color:#474747;">Cherry Canyon + Lookout Tower</a>, 4.6mi</div>
+                  <div class="trail-group">
+                    <p class="post-sub">Verdugos</p>
+                    <ul>
+                      <li><a href="#mount-thom">Mt Thom via Las Flores</a><span class="trail-distance">4.6mi</span></li>
+                      <li><a href="#chandler-motorway">Chandler Motorway</a><span class="trail-distance">6.1mi</span></li>
+                      <li><a href="#la-tuna-canyon">La Tuna Canyon</a><span class="trail-distance">7.5mi</span></li>
+                      <li><a href="#cherry-canyon">Cherry Canyon + Lookout Tower</a><span class="trail-distance">4.6mi</span></li>
+                    </ul>
                   </div>
-                  <div style="flex:1;">
-                    <div style="font-weight:500; margin-bottom:2px;">Angeles</div>
-                    <div>• <a href="#marslanding" style="text-decoration:none; color:#474747;">Angeles Crest to Marslanding</a>, 7.4mi</div>
-                    <div>• <a href="#earl-canyon" style="text-decoration:none; color:#474747;">Earl Canyon Trail</a>, 6.7mi</div>
-                    <div>• <a href="#tee-pee" style="text-decoration:none; color:#474747;">Tee Pee Trail</a>, 5.1mi</div>
-                    <div>• <a href="#crescenta-view" style="text-decoration:none; color:#474747;">Crescenta View Trail</a>, 6.3mi</div>
-                    <div>• <a href="#el-prieto" style="text-decoration:none; color:#474747;">El Prieto Trail</a>, 2.8mi</div>
-                    <div>• <a href="#san-gabriel-peak" style="text-decoration:none; color:#474747;">San Gabriel Peak via Redbox</a>, 4.5mi</div>
-                    <div>• <a href="#echo-mountain" style="text-decoration:none; color:#474747;">Echo Mountain via Sam Merrill</a>, 5.4mi</div>
-                    <div>• <a href="#henninger-flats" style="text-decoration:none; color:#474747;">Henninger Flats Trail</a>, 5.5mi</div>
-                    <div>• <a href="#eaton-canyon" style="text-decoration:none; color:#474747;">Eaton Canyon Trail</a>, 4.4mi</div>
+                  <div class="trail-group">
+                    <p class="post-sub">Angeles</p>
+                    <ul>
+                      <li><a href="#marslanding">Angeles Crest to Marslanding</a><span class="trail-distance">7.4mi</span></li>
+                      <li><a href="#earl-canyon">Earl Canyon Trail</a><span class="trail-distance">6.7mi</span></li>
+                      <li><a href="#tee-pee">Tee Pee Trail</a><span class="trail-distance">5.1mi</span></li>
+                      <li><a href="#crescenta-view">Crescenta View Trail</a><span class="trail-distance">6.3mi</span></li>
+                      <li><a href="#fern-truck-brown">Fern Truck + Brown Mountain Loop</a><span class="trail-distance">7.6mi</span></li>
+                      <li><a href="#el-prieto">El Prieto Trail</a><span class="trail-distance">2.8mi</span></li>
+                      <li><a href="#san-gabriel-peak">San Gabriel Peak via Redbox</a><span class="trail-distance">4.5mi</span></li>
+                      <li><a href="#echo-mountain">Echo Mountain via Sam Merrill</a> <span class="trail-closed">closed</span><span class="trail-distance">5.4mi</span></li>
+                      <li><a href="#henninger-flats">Henninger Flats Trail</a> <span class="trail-closed">closed</span><span class="trail-distance">5.5mi</span></li>
+                      <li><a href="#eaton-canyon">Eaton Canyon Trail</a> <span class="trail-closed">closed</span><span class="trail-distance">4.4mi</span></li>
+                    </ul>
                   </div>
-                  <div style="flex:1;">
-                    <div style="font-weight:500; margin-bottom:2px;">Other</div>
-                    <div>• <a href="#mt-baldy" style="text-decoration:none; color:#474747;">Mt Baldy Notch Trail</a>, 11mi</div>
-                    <div>• <a href="#inspiration-point" style="text-decoration:none; color:#474747;">Inspiration Point Loop</a>, 10mi</div>
-                    <div>• <a href="#mt-wilson-toll" style="text-decoration:none; color:#474747;">Mt Wilson Toll Road</a>, 16.9mi</div>
-                    <div>• <a href="#mount-lukens" style="text-decoration:none; color:#474747;">Mt Lukens via Dunsmore</a>, 9.9mi</div>
+                  <div class="trail-group">
+                    <p class="post-sub">Other</p>
+                    <ul>
+                      <li><a href="#mt-baldy">Mt Baldy Notch Trail</a><span class="trail-distance">11mi</span></li>
+                      <li><a href="#strawberry-peak">Strawberry Peak via Redbox Canyon</a><span class="trail-distance">7.2mi</span></li>
+                      <li><a href="#inspiration-point">Inspiration Point Loop</a> <span class="trail-closed">closed</span><span class="trail-distance">10mi</span></li>
+                      <li><a href="#mt-wilson-toll">Mt Wilson Toll Road</a> <span class="trail-closed">closed</span><span class="trail-distance">16.9mi</span></li>
+                      <li><a href="#mount-lukens">Mt Lukens via Dunsmore</a><span class="trail-distance">9.9mi</span></li>
+                    </ul>
                   </div>
-                </div><br>
-
-
-
+                </div>
 
                 <iframe src="https://www.google.com/maps/d/embed?mid=16Fz5_jftXULti1fmfZxndd97ePjuSTEj&ehbc=2E312F&ll=34.18361155311656%2C-118.22601892383909&z=11" width=100% height="480"></iframe>
 
@@ -969,7 +976,7 @@
                 </p><br/><br/>
 
                 <a name="nela-trails-further-favorites"></a>
-                <p class="post-section">Further Favorites</p>
+                <p class="post-section">Further favorites</p>
                 <p id="text07">10mi+ trails in Angeles National Forest and San Gabriels, many of which make LA hiking aficionado bucket lists. Up to an hour's drive away.</p></br>
 
                 <p class="post-sub"><a name="mt-baldy"></a><a href=https://www.alltrails.com/explore/trail/us/california/mount-san-antonio-mount-baldy-notch-trail?ref=result-card target="_blank">Mt Baldy Notch Trail</a></p>
@@ -989,7 +996,7 @@
                     <img src="static/img/lukens-snow.jpg" width=50% loading="lazy">
                 </p><br/>
 
-                <p class="post-sub"><a href=https://www.alltrails.com/trail/us/california/strawberry-peak-trail-via-redbox-canyon target="_blank"> Strawberry Peak Trail via Redbox Canyon</a></p>
+                <p class="post-sub"><a name="strawberry-peak"></a><a href=https://www.alltrails.com/trail/us/california/strawberry-peak-trail-via-redbox-canyon target="_blank"> Strawberry Peak Trail via Redbox Canyon</a></p>
                 <p id="text07small">7.2mi, 1.8k elevation gain | NOSHADE - VIEWS</small></p>
                 <p id="text07">Beautiful hike. Last two miles get more challenging with some bouldering and many false peaks. But the views at the end make it worthwhile</p>
 
@@ -1023,7 +1030,7 @@
 
 				<section id="emergent-properties-section">
 
-                <h3 class="post-title">Emergent Properties</h3>
+                <h3 class="post-title">Emergent properties</h3>
                 <div class="article-text">
 
                 <p id="text07">In artificial intelligence, emergent properties are behaviors that unexpectedly appear in a program. For example, applied Large Language Models (LLM) such as ChatGPT were designed to facilitate Q&A, but can also code and pass the bar exam, even though designers didn't intend for those skills explicitly.</p><br>
@@ -1032,7 +1039,7 @@
 
                 <p id="text07">LLMs are trained on a large corpus of text, goaling to predict the next probable word following a prompt. I kick-started a healthy operating model by logging calories and exercising daily. The more weight I lost, the better I felt. The more regular my exercise routine, the more energy I had, and the healthier I wanted to eat. This fitness flywheel reinforced healthy habits, similar to self-supervision employed to train LLMs today. </p><br>
 
-                 <p align=center id="text07small">Fitness Flywheel and Emergent Properties<br>
+                 <p align=center id="text07small">Fitness flywheel and emergent properties<br>
                  <img src="static/img/emergent-properties.png" width=70% loading="lazy"></p>
 
 
@@ -1055,7 +1062,7 @@
 
 
                 </div>
-                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Emergent Properties', 'https://john.marsland.org/ruminations/emergent-properties')" title="Copy link">🔗 <u>copy link</u></button></p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Emergent properties', 'https://john.marsland.org/ruminations/emergent-properties')" title="Copy link">🔗 <u>copy link</u></button></p>
 				</section>
 
 
@@ -1205,7 +1212,7 @@
 
 							<li><p id="text07" class="projects-item list-entry">
 								<span class="entry-icon"><i class="fas fa-music icon-color"></i></span>
-								<a href="https://github.com/almostvindiesel/stagecoach" target="_blank">StageCoach: Swipe right on Artists</a>
+								<a href="https://github.com/almostvindiesel/stagecoach" target="_blank">StageCoach: swipe right on artists</a>
 								   <span class="entry-desc">Love discovering new music live? Stagecoach matches your musical tastes to a festival lineup and curates a custom spotify playlist so you can plan which artists to see live, all in less than one minute.</span>
 								<span class="updated-date">Mar 2026</span>
 							</p></li>
@@ -1213,7 +1220,7 @@
 
 							<li><p id="text07" class="projects-item list-entry">
 								<span class="entry-icon"><i class="fas fa-mountain icon-color"></i></span>
-								<a href="https://github.com/almostvindiesel/johnmuirtraillookup" target="_blank">John Muir Trail Permit Lookup</a>
+								<a href="https://github.com/almostvindiesel/johnmuirtraillookup" target="_blank">John Muir Trail permit lookup</a>
 								   <span class="entry-desc">Getting a permit to hike the <a href="#jmt">John Muir Trail</a> is almost as difficult as hiking the trail itself.
 								   This chrome extension makes it easier to get open permits by streamlining the selection process. It generates a floating panel
 								   for the most popular SOBO and NOBO routes, auto fills dates / group numbers, and filters to the most relevant
@@ -1244,7 +1251,7 @@
 							<div style="clear: both; display:block"></div>
 							<li><p id="text07" class="projects-item list-entry">
 								<span class="entry-icon"><i class="fas fa-pizza-slice icon-color"></i></span>
-								<a href=#recipes target="_blank">Recipe Manager</a>
+								<a href=#recipes target="_blank">Recipe manager</a>
 								   <span class="entry-desc"><a href=https://www.paprikaapp.com/ target="_blank">Paprika</a> is an app I use to manage my personal recipes and those I find on the web. I built a service that syncs my favorite recipes to <a href="#recipes">this website</a>--especially those I honed over time--so you can make them too.</span>
 								<span class="updated-date">Feb 2020</span>
 							</p></li>
@@ -1264,14 +1271,14 @@
 
 							<li><p id="text07" class="projects-item list-entry">
 								<span class="entry-icon"><i class="fab fa-instagram icon-color"></i></span>
-								<a href=http://www.excelninja.com/snap target="_blank">Snap vs Insta Demographics</a>
+								<a href=http://www.excelninja.com/snap target="_blank">Snap vs Insta demographics</a>
 								   <span class="entry-desc">At one point, Snapchat was the fastest growing messenger app. I collected country and demographic usage data for Snap and Insta, and built a dashboard that compared each app.</span>
 								<span class="updated-date">Dec 2016</span>
 							</p></li>
 							<br/>
 							<li><p id="text07" class="projects-item list-entry">
 								<span class="entry-icon"><i class="fas fa-circle-play icon-color" ></i></span>
-								<a href="javascript:void(0)" onclick="toggleDivDisplay('joanneandjohn-screenshot')" >Our Spanish Wedding</a>
+								<a href="javascript:void(0)" onclick="toggleDivDisplay('joanneandjohn-screenshot')" >Our Spanish wedding</a>
 								   <span class="entry-desc">Joanne and I got married in Spain. I built this website that allowed guests to view event details, photos, and take an interactive quiz.</span>
 								<span class="updated-date">June 2014</span>
 							</p></li>

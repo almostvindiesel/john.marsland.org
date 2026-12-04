@@ -1307,3 +1307,54 @@ body {
 		font-size: 0.72rem;
 	}
 }
+
+/* Trail guide index: hikes grouped by area, distance on the right */
+.trail-index {
+	columns: 2;
+	column-gap: 2rem;
+	margin: 1rem 0;
+}
+.trail-group {
+	break-inside: avoid;
+	margin-bottom: 1.2rem;
+}
+.trail-group .post-sub {
+	padding-bottom: 0.25rem;
+	border-bottom: 1px solid #ccc;
+}
+.trail-group li {
+	display: flex;
+	align-items: baseline;
+	gap: 0.5rem;
+	padding: 0.35rem 0;
+	border-bottom: 1px solid #f0f0f0;
+	font-family: 'Source Sans Pro', sans-serif;
+	font-size: 0.85rem;
+	font-weight: 300;
+	line-height: 1.4;
+	color: #474747;
+}
+.trail-group a {
+	text-decoration: none;
+}
+.trail-group a:hover {
+	color: #309EDB;
+}
+.trail-closed {
+	font-size: 0.7rem;
+	color: #a55555;
+}
+.trail-distance {
+	margin-left: auto;
+	font-size: 0.75rem;
+	color: #888fc4;
+	white-space: nowrap;
+}
+@media (max-width: 600px) {
+	.trail-index {
+		columns: 1;
+	}
+	.trail-group li {
+		font-size: 15px;
+	}
+}
