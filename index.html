@@ -11,7 +11,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;1,200;1,400&display=swap" rel="stylesheet">
-	<link href="static/css/style.css?v=20261002b" rel="stylesheet">
+	<link href="static/css/style.css?v=20261203m" rel="stylesheet">
 	<link rel="stylesheet" href="static/css/fontawesome/all.min.css">
     <style>
       #main { opacity: 0; }
@@ -159,6 +159,12 @@
                         <br/><a id="writing-ruminations"></a><li><p id="text07b" class="writing-articles">Ruminations</p></li>
 
                             <li><p id="text07" class="writing-articles">
+                                &nbsp;&nbsp; <i class="fas fa-burger icon-color"></i> <a href="#fastfood-models">Good Enough Is the New Frontier</a> - surprising model eval results
+                                <span class="updated-date">Dec 2026</span>
+                                </p>
+                            </li>
+
+                            <li><p id="text07" class="writing-articles">
                                 &nbsp;&nbsp; <i class="fas fa-brain icon-color"></i> <a href="#jev">Jev vs Frontier LLMs</a> - cost effective classification
                                 <span class="updated-date">Oct 2026</span>
                                 </p>
@@ -195,6 +201,61 @@
 
 					</ul>
 				</section>
+
+
+                <section id="fastfood-models-section">
+                <div class="article-text">
+
+                <h3 align=center >Good Enough Is the New Frontier</h3><br/>
+
+                <p id="text07">I tested 14 AI models to power conversational calorie logging in <a href="https://fastfoodlog.com" target="_blank">FastFood</a>. An open-weight model won on accuracy, speed and cost together, Google came a close second, and OpenAI and Anthropic didn’t make the cut.</p><br>
+
+                <p id="text07b">WHY I BUILT FASTFOOD</p>
+                <p id="text07">Daily food logging is the most important first step to staying on track, but looking up food dozens of times a day gets old fast. So I built <a href="https://fastfoodlog.com" target="_blank">FastFood</a>, a calorie tracker where you just say or snap what you ate and it’s logged in seconds. I’ve kept logging for over two months, improved on all of my health goals (lower cholesterol, A1C and weight), and don’t plan to stop.</p><br>
+
+                <p id="text07">Making logging quick and easy is what kept me engaged. I spent weeks on data sources, the UX and speed, so FastFood could handle branded meals (“In-N-Out cheeseburger, animal style”), odd quantities (half an apple, 10 M&amp;Ms, 50 grams of oats), several foods in one message, and edits to past days.</p>
+                <p align=center><img src="static/img/fastfood-demo.gif?v=5" class="demo-gif" alt="FastFood logging a Starbucks latte with two slices of Dave’s Killer Bread, then half an avocado, 10 M&amp;Ms and 50 grams of dry oats" loading="lazy"></p><br>
+
+                <p id="text07b">MODEL EVALS</p>
+                <p id="text07">I needed a model that was right, fast and cheap. So I authored an evaluation dataset with real logs and known answers, and ran every model through it three times.</p><br>
+
+                <p align=center id="text07small">Every model I’ve tested for FastFood, November and December 2026</p>
+                <table class="results-table compact">
+                    <thead>
+                        <tr><th></th><th>Model</th><th>Accuracy%</th><th>Time per Task (s)</th><th>Cost (Per 1k)</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr class="keep fam-start"><td class="fam" rowspan="1">Z.ai</td><td class="m"><b>GLM 5.3 Flash<sup>*</sup></b> <span class="muted">current</span></td><td class="good">90</td><td class="good">2.1</td><td class="good">$0.50</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="1">DeepSeek</td><td class="m">DeepSeek V4.1 Flash</td><td>85</td><td class="good">1.8</td><td class="good">$0.60</td></tr>
+                        <tr class="keep fam-start"><td class="fam" rowspan="4">Google</td><td class="m"><b>Gemini 3.5 Flash-Lite</b> <span class="muted">backup</span></td><td class="good">90</td><td class="good">1.9</td><td class="good">$1.70</td></tr>
+                        <tr><td class="m">Gemini 3.7 Flash</td><td class="good">100</td><td>7.6</td><td>$7.00</td></tr>
+                        <tr><td class="m">Gemini 3.8 Flash</td><td class="good">92</td><td>5.8</td><td>$3.10</td></tr>
+                        <tr><td class="m">Gemini 3.1 Flash-Lite</td><td>67</td><td>3.5</td><td class="good">$1.80</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="1">Meta</td><td class="m">Muse Ember</td><td class="good">95</td><td>3.1</td><td class="good">$0.50</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="4">OpenAI</td><td class="m">GPT-6 Luna</td><td class="good">90</td><td>2.6</td><td class="good">$0.30</td></tr>
+                        <tr><td class="m">GPT-5.4 mini</td><td>88</td><td class="good">1.4</td><td>$2.00</td></tr>
+                        <tr><td class="m">gpt-oss-120b on Cerebras</td><td>73</td><td class="good">1.2</td><td>$2.20</td></tr>
+                        <tr><td class="m">GPT-5.4 nano</td><td>71</td><td class="good">1.5</td><td class="good">$0.50</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="1">Amazon</td><td class="m">Ergo 1.0</td><td class="good">95</td><td>4.9</td><td>$7.80</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="1">Alibaba</td><td class="m">Qwen 3.8 27B</td><td>83</td><td>7.3</td><td>$4.70</td></tr>
+                        <tr class="fam-start"><td class="fam" rowspan="1">Anthropic</td><td class="m">Claude Haiku 5.5</td><td>80</td><td class="good">1.7</td><td class="good">$0.90</td></tr>
+                    </tbody>
+                </table>
+                <p id="text07small" class="table-note">Time is the typical (median) wait for final numbers. Green marks at least 90% accuracy, 2.5 seconds or less, and under $2 per 1,000 logs.</p><br/>
+
+                <p id="text07b">WHAT I LEARNED</p>
+                <p id="text07">Open-weight models now compete with the frontier labs on focused tasks like this one. Of the models fast and cheap enough for FastFood, two of the top three come from Chinese open-weight labs: Z.ai’s GLM 5.3 Flash, which matched Gemini and now runs FastFood, and DeepSeek V4.1 Flash, as fast as anything I tested for a third of Gemini’s price. Anyone can host an open model, so hosts compete to serve them and prices keep falling.</p><br>
+                
+                <p id="text07">OpenAI came close: GPT-6 Luna matched the accuracy and was the cheapest, but was about half a second slower per log on average. Anthropic’s Claude Haiku was fast but topped out at 80%.</p><br>
+                
+                <p id="text07">Google was the only frontier lab that kept up. Gemini 3.5 Flash-Lite kept pace on accuracy and speed, and it’s FastFood’s backup.</p><br>
+                
+                <p id="text07">If more of the work people hand to AI looks like this, narrow, well-defined and repeated thousands of times a day, frontier labs will lose market share as baseline model capability improves. Intelligence is becoming a commodity. Good enough is the new frontier.</p><br>
+                
+                <p id="text07small" class="table-note"><sup>*</sup>FastFood runs GLM through Friendli with zero data retention, so logs aren’t kept or used for training.</p>
+                <br/><p id="text07small">⬅️ &nbsp;<a href=http://john.marsland.org/#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Good Enough Is the New Frontier', 'https://john.marsland.org/ruminations/fastfood-models')" title="Copy link">🔗 <u>copy link</u></button></p>
+                </div>
+                </section>
 
 
                 <section id="jev-section">
@@ -1145,6 +1206,14 @@
                         <br/>
 
 							<li><p id="text07" class="projects-item">
+								&nbsp;&nbsp; <img alt="FastFood logo" src="static/img/fastfood-icon.svg?v=2" height=19px style="vertical-align: middle; margin-right: 4px; filter: grayscale(1);" loading="lazy">
+								<a href="https://fastfoodlog.com" target="_blank">FastFood - effortless calorie tracking</a><br/>
+								   Most people quit calorie logging because it's tedious. With FastFood, you just say or snap what you ate, and calories and macros are logged in seconds. No searching databases, no scanning barcodes. Keep the promises you make to yourself.
+								<span class="updated-date">Oct 2026</span>
+							</p></li>
+							<br/>
+
+							<li><p id="text07" class="projects-item">
 								&nbsp;&nbsp; <img alt="Vidmired logo" src="static/img/vidmired-icon.png" height=19px style="vertical-align: middle; margin-right: 4px; filter: grayscale(1);" loading="lazy">
 								<a href="https://www.vidmired.com" target="_blank">Vidmired - stop scrolling, start streaming</a><br/>
 								   Finding something to watch shouldn't take longer than the show itself. Most nights, my wife and I would hopelessly browse streaming services and cross-reference reviews, yet quickly tire out and give into individually doomscrolling. Vidmired is your prestige picker that helps you find a title fast. It does one thing well: surface new, popular titles loved both by audiences and critics so you can start streaming, and stop scrolling faster.
@@ -1152,13 +1221,7 @@
 							</p></li>
 							<br/>
 
-							<li><p id="text07" class="projects-item">
-								&nbsp;&nbsp; <img alt="FastFood logo" src="static/img/fastfood-icon.svg" height=17px style="vertical-align: middle; margin-right: 4px; filter: grayscale(1);" loading="lazy">
-								<a href="https://fastfoodlog.com" target="_blank">FastFood - effortless calorie tracking</a><br/>
-								   Most people quit calorie logging because it's tedious. With FastFood, logging takes seconds. Describe your meal out loud and get accurate calories and macros instantly. No searching, no scanning, no snapping photos. Reach your goals faster with FastFood.
-								<span class="updated-date">Sept 2026</span>
-							</p></li>
-							<br/>
+							
 
 							<li><p id="text07" class="projects-item">
 								&nbsp;&nbsp; <i class="fas fa-music icon-color"></i>
