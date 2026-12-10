@@ -11,7 +11,7 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;1,200;1,400&family=Source+Serif+4:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
-	<link href="static/css/style.css?v=20261204i" rel="stylesheet">
+	<link href="static/css/style.css?v=20261210c" rel="stylesheet">
 	<link rel="stylesheet" href="static/css/fontawesome/all.min.css">
     <style>
       #main { opacity: 0; }
@@ -153,6 +153,12 @@
                             </li>
 
                             <li><p id="text07" class="writing-articles list-entry">
+                                <span class="entry-icon"><i class="fas fa-carrot icon-color"></i></span> <a href="#healthy-eating">Food for thought</a> <span class="entry-desc">A healthy habits reset</span>
+                                <span class="updated-date">Nov 2026</span>
+                                </p>
+                            </li>
+
+                            <li><p id="text07" class="writing-articles list-entry">
                                 <span class="entry-icon"><i class="fas fa-brain icon-color"></i></span> <a href="#jev">Jev vs frontier LLMs</a> <span class="entry-desc">Cost effective classification</span>
                                 <span class="updated-date">Oct 2026</span>
                                 </p>
@@ -170,11 +176,13 @@
                                 </p>
                             </li>
 
+                            <!-- Hidden for now; article section is still live at #emergent-properties
                             <li><p id="text07" class="writing-articles list-entry">
                                 <span class="entry-icon"><i class="fas fa-regular fa-lightbulb icon-color"></i></span> <a href="#emergent-properties">Emergent properties</a> <span class="entry-desc">LLMs and healthy living</span>
                                 <span class="updated-date">Jun 2023</span>
                                 </p>
                             </li>
+                            -->
 
                             <li><p id="text07" class="writing-articles list-entry">
                                 <span class="entry-icon"><i class="fa-solid fa-bars-progress icon-color"></i></span> <a href="#diminishing-returns">Diminishing returns</a> <span class="entry-desc">Living through experiences</span>
@@ -244,6 +252,96 @@
                 
                 <p id="text07small" class="table-note"><sup>*</sup>FastFood runs GLM through Friendli with zero data retention, so logs aren’t kept or used for training.</p>
                 <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Everyday inference', 'https://john.marsland.org/ruminations/fastfood-models')" title="Copy link">🔗 <u>copy link</u></button></p>
+                </div>
+                </section>
+
+
+                <section id="healthy-eating-section">
+                <div class="article-text">
+
+<h3 class="post-title">Food for thought</h3>
+
+                <p id="text07">I was running 20 miles a week, but my overall health had slipped. My LDL, blood pressure and A1C were all elevated. Today I’m down nearly 20 pounds, my blood pressure is back in the normal range, and my LDL and A1C have fallen. A few friends have asked how, so here’s what worked for me, in case it helps you.</p><br>
+
+                <p id="text07">I LOVE to eat. My brother’s a chef, we plan our vacations around food, and I even keep a <a href="#recipes">recipe site</a> of my favorite (not-so-healthy) eats. A regimen built on food I merely tolerated wouldn’t last, so I needed to find a way to enjoy the process. Managing what I ate turned out to be the most important piece by far, and it took three steps: <a href="#" onclick="document.getElementById('step-log').scrollIntoView({behavior:'smooth'});return false;">logging everything I ate</a> so I could see what was really going on, <a href="#" onclick="document.getElementById('step-staples').scrollIntoView({behavior:'smooth'});return false;">finding staple meals</a> I genuinely look forward to, and <a href="#" onclick="document.getElementById('step-cravings').scrollIntoView({behavior:'smooth'});return false;">taming my late-night cravings</a> so I could stay on track. The fourth step, <a href="#" onclick="document.getElementById('step-strength').scrollIntoView({behavior:'smooth'});return false;">strength training</a>, builds the muscle that keeps my metabolism up.</p><br>
+
+                <p class="post-section" id="step-log">1. Log your food</p>
+                <p id="text07">From past experience, I knew food logging was the most important first step to eating healthier, but I resisted it because it’s tedious. I’d used MyFitnessPal before, and hunting for the exact match in a nutrition database for every bite got old fast. I wanted something that kept me accountable without taking up much time.</p><br>
+
+                <p id="text07">So I started simple. I pinned a chat in Claude, just said what I ate, and had it track my calories and key macros. Logging by voice and chat was so much easier than searching a database. That hack worked for a few weeks, but eventually my tracking needs outgrew the chat, which inspired me to build an even better version: <a href="https://fastfoodlog.com" target="_blank">FastFood</a>, a conversational calorie counter I’ve been using for the past few months.</p><br>
+
+                <p id="text07">Most people start with a goal (say, losing 1 lb a week), which translates to a daily deficit of about 500 calories. I started that way too, but found it was critical to bake in a cheat or neutral day each week, where I ate at neutral calories or a slight surplus. That meant I had to plan for a larger deficit on the other days (about 700 calories in my case) to reach my goal.</p><br>
+
+                <p id="text07">Setting a calorie target matters most, but setting subgoals around protein and fiber goals helped me get there faster. Eating more of both helps you feel satiated and preserve muscle mass, making it easier to stick with the eating changes day by day.</p><br>
+
+                <p class="post-section" id="step-staples">2. Find your staples</p>
+                <p id="text07">I had to find meals I enjoyed that also pulled their weight on protein and fiber. After a lot of experimentation, I landed on four:</p><br>
+
+                <div class="staple-head"><span class="staple-num">01</span><span class="staple-name">Protein Greek yogurt</span><span class="staple-eyebrow">Staple 1 of 4</span></div>
+                <p id="text07">I used to top my yogurt like a sundae with all sorts of toppings. Many of those were just sugar in disguise. I've since cut back what I add and started including a scoop of protein powder, which adds sweetness and helps me hit my macros. The new version tastes great, is lower in calories, and keeps me fuller longer because it’s higher in protein and fiber.</p>
+
+                <p align=center><img src="static/img/protein-greek-yogurt.jpg" width=53% style="border-radius:14px" loading="lazy" alt="A bowl of thick Greek yogurt topped with pomegranate seeds"></p><br/>
+
+                <div class="compare">
+                    <div class="card now"><div class="tag">Healthy</div><ul><li>Non-fat Greek yogurt, 250g</li><li>Protein powder, 1 scoop</li><li>Pomegranate seeds, 30g</li><li>Psyllium husk powder<sup>*</sup>, 8g</li></ul><div class="stats"><div class="stat"><b>315</b><span>cal</span></div><div class="stat"><b>50g</b><span>protein</span></div><div class="stat"><b>9g</b><span>fiber</span></div></div></div>
+                    <div class="card"><div class="tag">Previously</div><ul><li>Low-fat Greek yogurt (Fage 2%), 250g</li><li>Granola, 50g</li><li>1 banana</li><li>Honey, 10g</li></ul><div class="stats"><div class="stat"><b>560</b><span>cal</span></div><div class="stat"><b>32g</b><span>protein</span></div><div class="stat"><b>7g</b><span>fiber</span></div></div></div>
+                </div>
+                <p id="text07small" class="table-note"><sup>*</sup>Mixed into a glass of water and had before the meal, not stirred into the yogurt.</p>
+                <br/>
+                <div class="staple-head"><span class="staple-num">02</span><span class="staple-name">Proatmeal</span><span class="staple-eyebrow">Staple 2 of 4</span></div>
+                <p id="text07">Oatmeal is a great warming way to start the day, but my regular version had too many extras. Small changes such as swapping 2% for 0% milk, removing granola, and adding protein powder have preserved most of the taste and significantly cut the cals:</p>
+
+                <div class="compare">
+                    <div class="card now"><div class="tag">Healthy</div><ul><li>Oatmeal, 60g</li><li>Protein powder, ½ scoop</li><li>0% milk, 150g</li><li>Fuyu persimmon, ½</li><li>Psyllium husk powder<sup>*</sup>, 8g</li></ul><div class="stats"><div class="stat"><b>400</b><span>cal</span></div><div class="stat"><b>25g</b><span>protein</span></div><div class="stat"><b>16g</b><span>fiber</span></div></div></div>
+                    <div class="card"><div class="tag">Previously</div><ul><li>Oatmeal, 60g</li><li>2% milk, 150g</li><li>1 banana</li><li>Granola, 50g</li><li>Fuyu persimmon, ½</li></ul><div class="stats"><div class="stat"><b>685</b><span>cal</span></div><div class="stat"><b>19g</b><span>protein</span></div><div class="stat"><b>15g</b><span>fiber</span></div></div></div>
+                </div>
+                <p id="text07small" class="table-note"><sup>*</sup>Mixed into a glass of water and had before the meal, not stirred into the oatmeal.</p><br/>
+                <div class="staple-head"><span class="staple-num">03</span><span class="staple-name">Quesadillas</span><span class="staple-eyebrow">Staple 3 of 4</span></div>
+                <p id="text07">Finding a new hot sauce and searing the quesadilla cheese down on the pan have enabled me to preserve much of the flavor I got from my previous quesadilla. Surprisingly, I've found that the carb balance tortillas taste great, especially when paired with a solid hot sauce. This has become one of my favorite staples.</p>
+
+                <div class="compare">
+                    <div class="card now"><div class="tag">Healthy</div><ul><li>Mission Whole Wheat Carb Balance tortilla, 1</li><li>Part-skim mozzarella, 40g</li><li>Egg whites, 150g</li><li>Hot sauce</li></ul><div class="stats"><div class="stat"><b>240</b><span>cal</span></div><div class="stat"><b>30g</b><span>protein</span></div><div class="stat"><b>18g</b><span>fiber</span></div></div></div>
+                    <div class="card"><div class="tag">Previously</div><ul><li>Mission flour tortilla, 1</li><li>4 cheese blend, 40g</li><li>1 egg</li><li>Butter, 4g</li><li>Salami, 3 slices</li></ul><div class="stats"><div class="stat"><b>515</b><span>cal</span></div><div class="stat"><b>27g</b><span>protein</span></div><div class="stat"><b>1g</b><span>fiber</span></div></div></div>
+                </div><br/>
+                <div class="staple-head"><span class="staple-num">04</span><span class="staple-name">BBQ chicken and veggies</span><span class="staple-eyebrow">Staple 4 of 4</span></div>
+                <p id="text07">I used to BBQ chicken thighs, served with a sauce and a small portion of zucchini. Now that I’ve figured out how to BBQ chicken breasts that taste great (secret: pound them thin, sear them quickly on one side, remove before overcooking), I’ve swapped thighs for breasts and added a big pile of zucchini (chayote and broccoli are great too) with just a touch of olive oil. While the overall calorie difference isn’t that significant, the larger serving of vegetables helps fight off cravings late at night.</p>
+
+                <div class="compare">
+                    <div class="card now"><div class="tag">Healthy</div><ul><li>BBQ chicken breasts, 200g</li><li>Air-fried or BBQed zucchini, 300g</li><li>Olive oil, 2g</li></ul><div class="stats"><div class="stat"><b>420</b><span>cal</span></div><div class="stat"><b>66g</b><span>protein</span></div><div class="stat"><b>3g</b><span>fiber</span></div></div></div>
+                    <div class="card"><div class="tag">Previously</div><ul><li>BBQ chicken thighs, 200g</li><li>Air-fried or BBQed zucchini, 100g</li><li>Olive oil, 4g</li><li>BBQ sauce, 2 tbsp</li></ul><div class="stats"><div class="stat"><b>560</b><span>cal</span></div><div class="stat"><b>53g</b><span>protein</span></div><div class="stat"><b>1g</b><span>fiber</span></div></div></div>
+                </div><br/>
+
+                <p id="text07">I typically have these staples for most of my meals. So I don’t tire of the same thing, I’ll experiment with small variations such as different fruit in my yogurt, various quesadilla hot sauces, and different marinades on chicken. I’ve reached a point where I actually crave these dishes instead of despising them. The cravings I used to have for less healthy foods are still there, but the volume has been turned down now that I’ve found food that I really enjoy.</p><br>
+
+                <p class="post-section" id="step-cravings">3. Reduce cravings</p>
+                <p id="text07">Late-night cravings were, and still are, the hardest to manage. When my energy is zapped and my willpower is low, I'm likely to slip. Having healthy snack substitutes on the ready was key to staying on track.</p><br>
+
+                <p id="text07">One of my biggest breakthroughs was finding healthy treats such as Sour Patch grapes. Take grapes (preferably riper than normal), toss them with True Lime powder (or lime juice), and throw them in the freezer. You get a sweet and sour, candy-like treat that’s low in calories and doubles as a bad decision mute button. If late nights are your Achilles heel, plan ahead and have a go-to set of snacks.</p><br>
+
+                <p id="text07">Other snacks that worked well for me:</p><br>
+
+                <p id="text07">• <strong>Popcorn. </strong>Lightly salted or buttered every once in a while.</p>
+                <p id="text07">• <strong>Turkey wraps.</strong> Turkey, pickle, and Dijon mustard.</p>
+                <p id="text07">• <strong>String cheese. </strong>It’s boring but satiating.</p>
+                <p id="text07">• <strong>Miso soup.</strong> Warming and satiating. Bonus: add tofu for extra protein.</p>
+                <p id="text07">• <strong>Pomegranate seeds.</strong> Nature’s gushers. They’re sweet, take time to eat, and satisfying.</p>
+<br>
+
+                <p id="text07">Increasing my fiber to at least 35g a day was crucial to managing my cravings. At night, that typically meant a big helping of air-fried veggies. During the day, I started regularly taking psyllium husk fiber (mixed with water) two to three times a day before meals, with an extra full glass of water. Not going to lie--it goes down like wet cardboard, but the gel it forms helps blunt blood sugar spikes and keeps me fuller longer. Bonus--encourages me to stay hydrated.</p><br>
+
+                <p class="post-section" id="step-strength">4. Strength train</p>
+                <p id="text07">Before focusing on my diet, I already spent a lot of time exercising, mostly <a href="#morning-addiction">trail running</a>. I’d dabble in conditioning and strength training here and there, but had a hard time making it a habit, even though I knew it was important. Running let me eat more each day, but it did little for my overall lean muscle mass, and less muscle means your body burns fewer calories at rest. So I finally willed my way into it. I joined a nearby gym and started doing nearly an hour of resistance training every other day.</p><br>
+
+                <p id="text07">The first month was a chore. I struggled to find exercises that built strength without aggravating old injuries, let alone creating new ones. But after a lot of experimentation, I settled on a routine and rotation that I’ve been progressively building on, made easier by logging my progress in the app <a href="https://www.hevyapp.com" target="_blank">Hevy</a>. I still look forward to running mornings, but I no longer dread strength training and actually enjoy seeing myself progress. What’s really helped me stick to it, though, is that I feel stronger than I ever have and want to continue feeling this way.</p><br>
+
+                <p align=center id="text07small">An example strength training workout from the Hevy app<br>
+                <img src="static/img/hevy-workout.png" width=50% style="border-radius:14px" loading="lazy" alt="A workout logged in the Hevy app: 45 minutes, nearly 17,000 lbs of volume and 9 records"></p><br/><br>
+
+                <p class="post-section">If you’re thinking about starting</p>
+                <p id="text07">If you only do one thing, start by logging everything you eat for three days in a row. You’ll learn a lot about your intake and where to start making changes, and it’s the habit everything else builds on. Pay close attention to your protein and fiber, since most people don’t get enough of both, especially fiber. It worked for me: I was running 20 miles a week and my health had still slipped, but what fixed it wasn’t more mileage. It was paying attention to what I ate and building some muscle. I feel stronger than I ever have, and I’m still adjusting as I go. If you try any of this, start small, stay curious, and find food you actually enjoy.</p><br>
+
+
+                <br/><p id="text07small">⬅️ &nbsp;<a href=#writing>back to writing</a> &nbsp;|&nbsp; <button class="share-btn" onclick="shareUrl(this, 'Food for thought', 'https://john.marsland.org/ruminations/healthy-eating')" title="Copy link">🔗 <u>copy link</u></button></p>
                 </div>
                 </section>
 
